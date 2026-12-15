@@ -92,3 +92,19 @@ post-trimming quality assessment and DADA2 denoising.
 - Documented Lesson 4 and reusable scripts.
 
 Next: DADA2 denoising and ASV generation.
+
+## December 15, 2026 - DADA2 Denoising
+
+- Successfully completed paired-end DADA2 denoising.
+- Execution time: 37 minutes and 8 seconds.
+- Generated 1,007 unique ASVs.
+- Retained 530,199 non-chimeric sequences.
+- Retained all 24 biological samples.
+- Final depth: 14,197 to 36,892 sequences per sample.
+- Overall raw read retention: 42.23%.
+- Examined sample-level and group-level read retention.
+- Documented DADA2 parameters and scientific reasoning.
+- Exported sequencing statistics and ASV results.
+- Created Lesson 5 learning notes and reusable script.
+
+Next: SILVA database verification and taxonomy.
