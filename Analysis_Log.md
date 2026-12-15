@@ -79,3 +79,16 @@ post-trimming quality assessment and DADA2 denoising.
 
 Next: Primer detection, Cutadapt trimming,
 post-trimming quality assessment and DADA2 denoising.
+
+## December 15, 2026 - Primer Removal
+
+- Quantified primer presence across all 48 FASTQ files.
+- Identified six preceding technical nucleotides.
+- Completed Cutadapt primer trimming.
+- Retained 1,035,639 read pairs (82.50%).
+- Retained all 24 biological samples.
+- Reviewed actual post-trimming quality statistics.
+- Selected initial DADA2 truncation lengths of 260/200 bp.
+- Documented Lesson 4 and reusable scripts.
+
+Next: DADA2 denoising and ASV generation.
