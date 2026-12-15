@@ -51,3 +51,17 @@ required for more informative DADA2 error modeling.
 - Examine quality profiles across all samples.
 - Remove sequencing primers.
 - Perform DADA2 denoising.
+
+## December 15, 2026 - Metadata and QIIME 2 Import
+
+- Generated sample metadata for 24 samples.
+- Assigned three experimental groups, eight samples each.
+- Generated paired-end FASTQ manifest.
+- Successfully imported all sequencing data into QIIME 2.
+- Generated and opened demux-summary.qzv.
+- Confirmed 1,255,388 forward and reverse reads.
+- Documented Lessons 2 and 3.
+- Created reusable import and visualization script.
+
+Next: Primer detection, Cutadapt trimming,
+post-trimming quality assessment and DADA2 denoising.
