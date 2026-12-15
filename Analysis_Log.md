@@ -21,3 +21,33 @@
 - Import sequencing data into QIIME 2.
 - Assess sequencing quality.
 
+
+## December 15, 2026
+
+### Completed
+
+- Investigated simplified ENA sequencing quality scores.
+- Retrieved 24 normalized NCBI SRA files.
+- Converted all SRA files into 48 paired-end FASTQ files.
+- Verified gzip file integrity.
+- Confirmed 2,510,776 individual sequencing reads.
+- Calculated sequencing depth for all 24 samples.
+- Confirmed matching forward and reverse read counts.
+- Verified paired-read identifiers for all 24 samples.
+- Selected normalized NCBI data for downstream analysis.
+- Prepared detailed educational notes.
+
+### Scientific Decision
+
+Use NCBI normalized sequencing data because the tested
+sample retains detailed per-base quality information
+required for more informative DADA2 error modeling.
+
+### Next Steps
+
+- Prepare experimental sample metadata.
+- Create paired-end FASTQ manifest.
+- Import sequencing data into QIIME 2.
+- Examine quality profiles across all samples.
+- Remove sequencing primers.
+- Perform DADA2 denoising.
