@@ -1,0 +1,7 @@
+Expected ASVs: 1007
+Tree tips: 1007
+Unique tree identifiers: 1007
+Missing ASVs: 0
+Unexpected tree identifiers: 0
+Root children: 2
+PASS: All ASVs are represented in the tree.

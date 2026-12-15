@@ -123,3 +123,20 @@ Next: SILVA database verification and taxonomy.
 - Documented Lesson 6.
 
 Next: Short ASV quality control and phylogenetic analysis.
+
+## December 15, 2026 - Phylogenetic Analysis
+
+- Completed final quality assessment of 1,007 ASVs.
+- Investigated seven unusually short ASVs.
+- Short ASVs accounted for only 14 sequence observations.
+- Retained all ASVs for primary analysis.
+- Completed MAFFT multiple sequence alignment.
+- Completed alignment masking.
+- Constructed phylogenetic tree using FastTree.
+- Generated midpoint-rooted phylogenetic tree.
+- Exported the tree in Newick format.
+- Verified all 1,007 ASV identifiers in the tree.
+- No missing, unexpected or duplicate identifiers.
+- Documented Lesson 7 and reusable scripts.
+
+Next: Alpha rarefaction and microbial diversity analysis.
