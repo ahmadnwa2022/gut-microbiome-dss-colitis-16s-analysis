@@ -1,0 +1,25 @@
+index,d__Bacteria,sample-name,group,treatment,biosample,age,sex,strain,organism,sample-source,replicate
+SRR22803364,25241.0,Con_Fa_3,CON,DSS_colitis,SAMN32189751,8 weeks,female,C57BL/6,Mus musculus,faeces,replicate=biological replicate 10
+SRR22803365,17909.0,CON_2,CON,DSS_colitis,SAMN32189750,8 weeks,female,C57BL/6,Mus musculus,faeces,replicate=biological replicate 9
+SRR22803366,29363.0,B_11,BU,DSS_B_uniformis,SAMN32189749,8 weeks,female,C57BL/6,Mus musculus,faeces,replicate=biological replicate 8
+SRR22803367,24694.0,B_10,BU,DSS_B_uniformis,SAMN32189748,8 weeks,female,C57BL/6,Mus musculus,faeces,replicate=biological replicate 7
+SRR22803368,36892.0,B_8,BU,DSS_B_uniformis,SAMN32189747,8 weeks,female,C57BL/6,Mus musculus,faeces,replicate=biological replicate 6
+SRR22803369,23936.0,B_6,BU,DSS_B_uniformis,SAMN32189746,8 weeks,female,C57BL/6,Mus musculus,faeces,replicate=biological replicate 5
+SRR22803370,18033.0,B_5,BU,DSS_B_uniformis,SAMN32189745,8 weeks,female,C57BL/6,Mus musculus,faeces,replicate=biological replicate 4
+SRR22803371,19510.0,NC_11,NC,Healthy_control,SAMN32189765,8 weeks,female,C57BL/6,Mus musculus,faeces,replicate=biological replicate 24
+SRR22803372,16678.0,NC_10,NC,Healthy_control,SAMN32189764,8 weeks,female,C57BL/6,Mus musculus,faeces,replicate=biological replicate 23
+SRR22803373,14197.0,NC_7,NC,Healthy_control,SAMN32189763,8 weeks,female,C57BL/6,Mus musculus,faeces,replicate=biological replicate 22
+SRR22803374,18498.0,NC_6,NC,Healthy_control,SAMN32189762,8 weeks,female,C57BL/6,Mus musculus,faeces,replicate=biological replicate 21
+SRR22803375,29038.0,B_3,BU,DSS_B_uniformis,SAMN32189744,8 weeks,female,C57BL/6,Mus musculus,faeces,replicate=biological replicate 3
+SRR22803376,23437.0,NC_5,NC,Healthy_control,SAMN32189761,8 weeks,female,C57BL/6,Mus musculus,faeces,replicate=biological replicate 20
+SRR22803377,14913.0,NC_4,NC,Healthy_control,SAMN32189760,8 weeks,female,C57BL/6,Mus musculus,faeces,replicate=biological replicate 19
+SRR22803378,15907.0,NC_2,NC,Healthy_control,SAMN32189759,8 weeks,female,C57BL/6,Mus musculus,faeces,replicate=biological replicate 18
+SRR22803379,17783.0,NC_1,NC,Healthy_control,SAMN32189758,8 weeks,female,C57BL/6,Mus musculus,faeces,replicate=biological replicate 17
+SRR22803380,29818.0,CON_12,CON,DSS_colitis,SAMN32189757,8 weeks,female,C57BL/6,Mus musculus,faeces,replicate=biological replicate 16
+SRR22803381,21325.0,CON_11,CON,DSS_colitis,SAMN32189756,8 weeks,female,C57BL/6,Mus musculus,faeces,replicate=biological replicate 15
+SRR22803382,17824.0,CON_10,CON,DSS_colitis,SAMN32189755,8 weeks,female,C57BL/6,Mus musculus,faeces,replicate=biological replicate 14
+SRR22803383,21159.0,CON_9,CON,DSS_colitis,SAMN32189754,8 weeks,female,C57BL/6,Mus musculus,faeces,replicate=biological replicate 13
+SRR22803384,24152.0,CON_8,CON,DSS_colitis,SAMN32189753,8 weeks,female,C57BL/6,Mus musculus,faeces,replicate=biological replicate 12
+SRR22803385,24432.0,CON_6,CON,DSS_colitis,SAMN32189752,8 weeks,female,C57BL/6,Mus musculus,faeces,replicate=biological replicate 11
+SRR22803386,21360.0,B_2,BU,DSS_B_uniformis,SAMN32189743,8 weeks,female,C57BL/6,Mus musculus,faeces,replicate=biological replicate 2
+SRR22803387,24100.0,B_1,BU,DSS_B_uniformis,SAMN32189742,8 weeks,female,C57BL/6,Mus musculus,faeces,replicate=biological replicate 1

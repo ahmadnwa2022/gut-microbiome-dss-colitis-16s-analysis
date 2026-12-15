@@ -108,3 +108,18 @@ Next: DADA2 denoising and ASV generation.
 - Created Lesson 5 learning notes and reusable script.
 
 Next: SILVA database verification and taxonomy.
+
+## December 15, 2026 - Taxonomic Classification
+
+- Successfully classified 1,007 ASVs using SILVA 144.
+- All ASVs were assigned to Bacteria.
+- Mean classification confidence: 95.63%.
+- Phylum assignments: 1,004 ASVs.
+- Genus assignments: 718 ASVs.
+- Verified database-specific taxonomy hierarchy.
+- Generated interactive microbial composition plots.
+- Examined descriptive treatment-group differences.
+- Exported taxonomy and abundance tables.
+- Documented Lesson 6.
+
+Next: Short ASV quality control and phylogenetic analysis.
