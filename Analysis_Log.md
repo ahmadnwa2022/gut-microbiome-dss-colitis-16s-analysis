@@ -159,3 +159,18 @@ Next: Alpha rarefaction and microbial diversity analysis.
 - Created Lesson 8 learning notes and reusable script.
 
 Next: Differential abundance analysis and RStudio.
+
+## December 16, 2026 - Differential Abundance
+
+- Generated genus-level abundance table using SILVA 144.
+- Completed four ANCOM-BC2 models.
+- Evaluated three biological contrasts at two taxonomic resolutions.
+- Examined pseudocount sensitivity.
+- Integrated statistical outputs using Python and Pandas.
+- Applied additional FDR correction using Statsmodels.
+- Generated combined differential abundance tables.
+- Verified statistical summary counts.
+- Documented scientific findings and limitations.
+- Created Lesson 9 learning notes and reusable scripts.
+
+Next: RStudio microbiome analysis.
