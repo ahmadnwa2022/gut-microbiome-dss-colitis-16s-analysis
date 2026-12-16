@@ -140,3 +140,22 @@ Next: Short ASV quality control and phylogenetic analysis.
 - Documented Lesson 7 and reusable scripts.
 
 Next: Alpha rarefaction and microbial diversity analysis.
+
+## December 16, 2026 - Microbial Diversity
+
+- Completed alpha rarefaction analysis.
+- Selected sampling depth of 13,210 sequences.
+- Retained all 24 biological samples.
+- Generated four alpha diversity metrics.
+- Generated four beta diversity distance matrices.
+- Completed Kruskal-Wallis statistical comparisons.
+- Evaluated multiple-testing correction.
+- Completed PERMANOVA and PERMDISP analyses.
+- Calculated PERMANOVA effect sizes.
+- Examined actual PCoA coordinates.
+- Observed significant treatment-related community differences.
+- Documented numerical but non-significant alpha diversity recovery.
+- Exported numerical diversity results.
+- Created Lesson 8 learning notes and reusable script.
+
+Next: Differential abundance analysis and RStudio.
