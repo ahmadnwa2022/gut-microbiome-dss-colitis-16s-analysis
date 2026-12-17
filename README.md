@@ -77,3 +77,13 @@ of publicly available sequencing data.
 
 Raw sequencing data and large reference databases
 are not stored in this repository.
+
+## Lesson 10: RStudio microbiome analysis
+
+R-based visualization and statistical analysis of
+QIIME 2 and ANCOM-BC2 microbiome results.
+
+- Nine analytical figures in Figures/.
+- Statistical outputs in Results/R_Analysis/.
+- Reproducible code in Scripts/.
+- Detailed documentation in Learning_Notes/.

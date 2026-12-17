@@ -1,0 +1,5 @@
+Metric	R2	PERMANOVA_p	PERMDISP_p
+Bray-Curtis	0.2652	0.001	0.945
+Jaccard	0.2417	0.001	0.88
+Weighted UniFrac	0.2881	0.001	0.96
+Unweighted UniFrac	0.3157	0.001	0.614

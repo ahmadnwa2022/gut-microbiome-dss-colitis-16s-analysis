@@ -174,3 +174,13 @@ Next: Differential abundance analysis and RStudio.
 - Created Lesson 9 learning notes and reusable scripts.
 
 Next: RStudio microbiome analysis.
+
+## Lesson 10: R-based microbiome analysis
+
+- Validated phyloseq object with 1007 ASVs and 24 samples.
+- Generated sequencing depth and alpha diversity plots.
+- Reproduced beta diversity and permutation tests in R.
+- Generated taxonomic composition and abundance heatmaps.
+- Visualized ANCOM-BC2 differential abundance results.
+- Exported figures, statistical tables and session information.
+- Prepared reproducibility documentation.
